@@ -9,7 +9,7 @@
 
 ## 📌 Overview
 
-**GUIDO** is an autonomous mobile robotics system designed and developed as part of the **ET2223 – Microprocessors, Microcontrollers and Embedded Systems** module at **General Sir John Kotelawala Defence University (KDU)**.
+**GUIDO** is an autonomous mobile robotics system designed and developed as part of the **ET2223 – Microprocessors, Microcontrollers and Embedded Systems** module at **General Sir John Kotelawala Defence University**.
 
 The robot was developed to perform autonomous navigation using multiple sensors and embedded control techniques. The system integrates **PID control**, a **Finite State Machine (FSM)**, motor control, obstacle detection, colour sensing, orientation sensing, and servo-based object manipulation.
 
